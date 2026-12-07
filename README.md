@@ -1,6 +1,8 @@
 # Calculadoras Hidráulicas para Bombas Centrífugas (Español)
 
 [![Herramientas Web](https://img.shields.io/badge/Calculadoras_Online-ysmbombas.com-0b4f8a)](https://ysmbombas.com/herramientas/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943363.svg)](https://doi.org/10.5281/zenodo.24943363)
+[![Hugging Face Space](https://img.shields.io/badge/Hugging_Face-Calculadoras_ES-ffd21e)](https://huggingface.co/spaces/ysmpumps/calculadoras-bombas-industriales-es)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 Biblioteca ligera en **Python** (cero dependencias externas) con las ecuaciones estándar de ingeniería hidráulica para selección, diagnóstico de cavitación y cálculo de potencia de **bombas centrífugas de proceso industrial (ANSI/ASME B73.1, ISO 5199 y API 610)** en Latinoamérica y España.
@@ -36,6 +38,13 @@ print(res_pwr)
 # 3. Reducción de velocidad con VFD de 1750 RPM a 1450 RPM
 print(leyes_afinidad(q1=100, h1=50, p1_kw=22, n1_rpm=1750, n2_rpm=1450))
 ```
+
+## Datasets Abiertos y Ecosistema Técnico (CC BY 4.0)
+
+- **Zenodo (CERN, DOI Permanente):** [Matriz Abierta de Compatibilidad Química y Selección de Aleaciones (`10.5281/zenodo.24943363`)](https://zenodo.org/records/24943363) · Concept DOI: [`10.5281/zenodo.24943362`](https://doi.org/10.5281/zenodo.24943362)
+- **Hugging Face Space (App Interactiva Gratuita):** [ysmpumps/calculadoras-bombas-industriales-es](https://huggingface.co/spaces/ysmpumps/calculadoras-bombas-industriales-es)
+- **Hugging Face Dataset (CSV):** [ysmpumps/matriz-compatibilidad-quimica-bombas-es](https://huggingface.co/datasets/ysmpumps/matriz-compatibilidad-quimica-bombas-es)
+- **Kaggle Dataset:** [Compatibilidad Química y Aleaciones Bombas (ES)](https://www.kaggle.com/datasets/leimingke/compatibilidad-qumica-y-aleaciones-bombas-es)
 
 ## Mantenimiento y Referencias Técnicas
 
